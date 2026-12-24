@@ -28,6 +28,8 @@
     "eslint": "^7.15.0"
   },
   "overrides": {
-    "cross-spawn": "7.1.2"
+    "eslint": {
+      "cross-spawn": "7.1.2"
+    }
   }
 }
