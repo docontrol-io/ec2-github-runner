@@ -26,5 +26,8 @@
     "@vercel/ncc": "^0.25.1",
     "dotenv": "^8.2.0",
     "eslint": "^7.15.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }
